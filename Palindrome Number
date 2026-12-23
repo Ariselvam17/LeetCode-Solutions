@@ -1,0 +1,25 @@
+class Solution {
+    public boolean isPalindrome(int x) {
+        if(x<0){
+        return false;
+        }
+        else{
+            String num=String.valueOf(x);
+            int st=0;
+            int ed=num.length()-1;
+            while(st<ed){
+                if(num.charAt(st)!=num.charAt(ed)){
+                    return false;
+                }
+                    st++;
+                    ed--;
+            } 
+        
+                    return true;
+                
+            }
+        }
+}
+
+        
+    
